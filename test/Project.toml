@@ -13,10 +13,10 @@ SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [compat]
-Aqua = "0.6, 0.8"
+Aqua = "0.8.19"
 Documenter = "0.27, 1.19"
 IterTools = "1"
-JET = "0"
+JET = "0.9.18, 0.13.7"
 JuliaFormatter = "1"
 SimpleWeightedGraphs = "1"
 Test = "1"
