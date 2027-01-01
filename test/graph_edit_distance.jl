@@ -51,7 +51,7 @@ end
     add_edge!(H, 1, 3)
     c_origin = GraphsOptim.get_default_edit_costs(G, H)
 
-    # increating costs for node subsitutions 
+    # Increase the costs of node substitution, deletion and insertion.
     c = GraphsOptim.EditCosts(
         ones(Int, nv(G), nv(H)),
         5 * c_origin.c_iε,
@@ -67,7 +67,7 @@ end
         optimize!(model)
         @test objective_value(model) == 4
     end
-    # increating costs for edge subsitutions 
+    # Increase the costs of edge deletion and insertion.
     c = GraphsOptim.EditCosts(
         c_origin.c_ik,
         c_origin.c_iε,
